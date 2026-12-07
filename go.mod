@@ -6,7 +6,7 @@ require (
 	github.com/bramca/go-syntax-tree v1.0.0
 	github.com/google/uuid v1.6.0
 	github.com/ing-bank/gormtestutil v0.0.1
-	github.com/stoewer/go-strcase v1.3.1
+	github.com/stoewer/go-strcase v1.4.0
 	github.com/survivorbat/go-tsyncmap v0.0.0
 	github.com/survivorbat/gorm-deep-filtering v0.3.0
 	github.com/survivorbat/gorm-query-convert v0.1.0
